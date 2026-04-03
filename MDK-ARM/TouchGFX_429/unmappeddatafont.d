@@ -1,0 +1,13 @@
+touchgfx_429\unmappeddatafont.o: ../touchgfx/generated/fonts/src/unmappeddatafont.cpp
+touchgfx_429\unmappeddatafont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/FlashDataReader.hpp
+touchgfx_429\unmappeddatafont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Types.hpp
+touchgfx_429\unmappeddatafont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+touchgfx_429\unmappeddatafont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\unmappeddatafont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Config.hpp
+touchgfx_429\unmappeddatafont.o: ../touchgfx/generated/fonts/include/fonts/ApplicationFontProvider.hpp
+touchgfx_429\unmappeddatafont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/FontManager.hpp
+touchgfx_429\unmappeddatafont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Font.hpp
+touchgfx_429\unmappeddatafont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Unicode.hpp
+touchgfx_429\unmappeddatafont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+touchgfx_429\unmappeddatafont.o: ../touchgfx/generated/fonts/include/fonts/CompressedUnmappedFontCache.hpp
+touchgfx_429\unmappeddatafont.o: ../touchgfx/generated/fonts/include/fonts/UnmappedDataFont.hpp

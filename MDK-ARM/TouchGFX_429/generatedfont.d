@@ -1,0 +1,13 @@
+touchgfx_429\generatedfont.o: ../touchgfx/generated/fonts/src/generatedfont.cpp
+touchgfx_429\generatedfont.o: ../touchgfx/generated/fonts/include/fonts/GeneratedFont.hpp
+touchgfx_429\generatedfont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/ConstFont.hpp
+touchgfx_429\generatedfont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Font.hpp
+touchgfx_429\generatedfont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Unicode.hpp
+touchgfx_429\generatedfont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+touchgfx_429\generatedfont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Types.hpp
+touchgfx_429\generatedfont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+touchgfx_429\generatedfont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\generatedfont.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Config.hpp
+touchgfx_429\generatedfont.o: ../touchgfx/generated/fonts/include/fonts/CompressedFontCache.hpp
+touchgfx_429\generatedfont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+touchgfx_429\generatedfont.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
