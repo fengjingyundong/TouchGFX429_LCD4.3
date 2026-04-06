@@ -1,6 +1,5 @@
 touchgfx_429\sdrem.o: ..\Drivers\BSP\SDRAM\sdrem.c
 touchgfx_429\sdrem.o: ..\Drivers\BSP\SDRAM\sdram.h
-touchgfx_429\sdrem.o: ../Core/Inc/fmc.h
 touchgfx_429\sdrem.o: ../Core/Inc/main.h
 touchgfx_429\sdrem.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
 touchgfx_429\sdrem.o: ../Core/Inc/stm32f4xx_hal_conf.h
@@ -43,6 +42,7 @@ touchgfx_429\sdrem.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h
 touchgfx_429\sdrem.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 touchgfx_429\sdrem.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 touchgfx_429\sdrem.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+touchgfx_429\sdrem.o: ../Core/Inc/fmc.h
 touchgfx_429\sdrem.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
 touchgfx_429\sdrem.o: ../Core/Inc/FreeRTOSConfig.h
 touchgfx_429\sdrem.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h

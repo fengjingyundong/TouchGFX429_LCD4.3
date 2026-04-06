@@ -11,6 +11,9 @@
 #include <touchgfx/widgets/ButtonWithLabel.hpp>
 #include <touchgfx/widgets/TextAreaWithWildcard.hpp>
 #include <touchgfx/widgets/TextArea.hpp>
+#include <touchgfx/containers/buttons/Buttons.hpp>
+#include <touchgfx/mixins/ClickListener.hpp>
+#include <touchgfx/widgets/RepeatButton.hpp>
 
 class screenViewBase : public touchgfx::View<screenPresenter>
 {
@@ -18,6 +21,22 @@ public:
     screenViewBase();
     virtual ~screenViewBase();
     virtual void setupScreen();
+
+    /*
+     * Virtual Action Handlers
+     */
+    virtual void btn_ledClickCallBack()
+    {
+        // Override and implement this function in screen
+    }
+    virtual void btn_repeatClickCallBack()
+    {
+        // Override and implement this function in screen
+    }
+    virtual void btn_beepTouchCallback()
+    {
+        // Override and implement this function in screen
+    }
 
 protected:
     FrontendApplication& application() {
@@ -34,6 +53,8 @@ protected:
     touchgfx::TextArea textArea_DateTime;
     touchgfx::TextArea textArea4;
     touchgfx::TextArea textArea5;
+    touchgfx::ClickListener< touchgfx::TextButtonStyle< touchgfx::ImageButtonStyle< touchgfx::TouchButtonTrigger >  >  > btn_beep;
+    touchgfx::RepeatButton repeatButton;
 
     /*
      * Wildcard Buffers
@@ -42,6 +63,18 @@ protected:
     touchgfx::Unicode::UnicodeChar textArea1Buffer[TEXTAREA1_SIZE];
 
 private:
+
+    /*
+     * Callback Declarations
+     */
+    touchgfx::Callback<screenViewBase, const touchgfx::AbstractButton&> buttonCallback;
+    touchgfx::Callback<screenViewBase, const touchgfx::AbstractButtonContainer&> flexButtonCallback;
+
+    /*
+     * Callback Handler Declarations
+     */
+    void buttonCallbackHandler(const touchgfx::AbstractButton& src);
+    void flexButtonCallbackHandler(const touchgfx::AbstractButtonContainer& src);
 
 };
 

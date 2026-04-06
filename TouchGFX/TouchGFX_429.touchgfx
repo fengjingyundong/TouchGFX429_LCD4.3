@@ -7,10 +7,12 @@
           {
             "Type": "ButtonWithLabel",
             "Name": "btn_LED",
-            "Width": 240,
+            "X": 619,
+            "Y": 425,
+            "Width": 175,
             "Height": 50,
-            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
-            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
             "TextId": "__SingleUse_H12H",
             "ReleasedColor": {
               "Red": 255,
@@ -22,8 +24,7 @@
               "Green": 255,
               "Blue": 255
             },
-            "TextRotation": "0",
-            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+            "TextRotation": "0"
           },
           {
             "Type": "TextArea",
@@ -77,8 +78,8 @@
           {
             "Type": "TextArea",
             "Name": "textArea4",
-            "X": 400,
-            "Y": 154,
+            "X": 363,
+            "Y": 151,
             "Width": 100,
             "Height": 25,
             "TextId": "__SingleUse_RCPB",
@@ -103,9 +104,91 @@
               "Blue": 255
             },
             "WideTextAction": 1
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_beep",
+            "X": 225,
+            "Y": 425,
+            "Width": 175,
+            "Height": 50,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 13,
+                "TextId": "__SingleUse_ZDBB",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "ColorPressed": {
+                  "Red": 231,
+                  "Green": 154,
+                  "Blue": 9
+                }
+              },
+              {
+                "Type": "ImageButtonStyle",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\small_rounded_normal.json",
+                "ImageReleased": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
+                "ImagePressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png"
+              }
+            ],
+            "Clickable": true
+          },
+          {
+            "Type": "RepeatButton",
+            "Name": "repeatButton",
+            "X": 423,
+            "Y": 425,
+            "Width": 175,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
+            "Delay": 200,
+            "Interval": 1000
           }
         ],
-        "Interactions": []
+        "Interactions": [
+          {
+            "InteractionName": "btn_ledClicked",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_LED"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "btn_ledClickCallBack"
+            }
+          },
+          {
+            "InteractionName": "btn_repeat",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "repeatButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "btn_repeatClickCallBack"
+            }
+          },
+          {
+            "InteractionName": "btn_beepTouch",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_beep"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "btn_beepTouchCallback"
+            }
+          }
+        ]
       }
     ],
     "CustomContainerDefinitions": [],

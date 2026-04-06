@@ -10,11 +10,12 @@ KEEP extern const uint32_t indicesGb[] TEXT_LOCATION_FLASH_ATTRIBUTE;
 // Remap all strings
 TEXT_LOCATION_FLASH_PRAGMA
 KEEP extern const uint32_t indicesGb[] TEXT_LOCATION_FLASH_ATTRIBUTE = {
-    0,  // T___SINGLEUSE_G31P: "TouchGFX429-V1.0\nDate: 2026-04-03"
-    86, // T___SINGLEUSE_RCPB: "?? ??!"
-    52, // T___SINGLEUSE_I8LH: "2026/04/03    09:10:20"
-    96, // T___SINGLEUSE_BZH1: "?C"
-    93, // T___SINGLEUSE_IPMK: "0\n"
-    34, // T___SINGLEUSE_OB7W: "The Temperture: <>"
-    75  // T___SINGLEUSE_H12H: "Button-LED"
+    86,  // T___SINGLEUSE_ZDBB: "Beep ???"
+    0,   // T___SINGLEUSE_G31P: "TouchGFX429-V1.0\nDate: 2026-04-05"
+    95,  // T___SINGLEUSE_RCPB: "?? ??!"
+    52,  // T___SINGLEUSE_I8LH: "2026/04/03    09:10:20"
+    105, // T___SINGLEUSE_BZH1: "?C"
+    102, // T___SINGLEUSE_IPMK: "0\n"
+    34,  // T___SINGLEUSE_OB7W: "The Temperture: <>"
+    75   // T___SINGLEUSE_H12H: "Button-LED"
 };

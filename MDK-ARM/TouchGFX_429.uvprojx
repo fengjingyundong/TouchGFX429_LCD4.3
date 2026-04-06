@@ -314,7 +314,7 @@
           </ArmAdsMisc>
           <Cads>
             <interw>1</interw>
-            <Optim>4</Optim>
+            <Optim>2</Optim>
             <oTime>0</oTime>
             <SplitLS>0</SplitLS>
             <OneElfS>1</OneElfS>
@@ -340,7 +340,7 @@
               <MiscControls>--diag_suppress=111</MiscControls>
               <Define>USE_HAL_DRIVER,STM32F429xx,STM32_THREAD_SAFE_STRATEGY=4</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../Drivers/BSP/SDRAM;../Drivers/BSP/RGBLCD;../TouchGFX/App;../TouchGFX/target/generated;../TouchGFX/target;../middlewares/st/touchgfx/framework/include;../touchgfx/generated/fonts/include;../touchgfx/generated/gui_generated/include;../touchgfx/generated/images/include;../touchgfx/generated/texts/include;../touchgfx/generated/videos/include;../touchgfx/gui/include</IncludePath>
+              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../Drivers/BSP/DWT;../Drivers/BSP/SDRAM;../Drivers/BSP/RGBLCD;../Drivers/BSP/TOUCH;../Drivers/BSP/PCF8574;../Drivers/BSP/MIDD;../TouchGFX/App;../TouchGFX/target/generated;../TouchGFX/target;../middlewares/st/touchgfx/framework/include;../touchgfx/generated/fonts/include;../touchgfx/generated/gui_generated/include;../touchgfx/generated/images/include;../touchgfx/generated/texts/include;../touchgfx/generated/videos/include;../touchgfx/gui/include</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -2563,6 +2563,31 @@
               <FileType>1</FileType>
               <FilePath>..\Drivers\BSP\RGBLCD\rgblcd.c</FilePath>
             </File>
+            <File>
+              <FileName>dwt.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\DWT\dwt.c</FilePath>
+            </File>
+            <File>
+              <FileName>i2c_soft.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\TOUCH\i2c_soft.c</FilePath>
+            </File>
+            <File>
+              <FileName>gt1151.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\TOUCH\gt1151.c</FilePath>
+            </File>
+            <File>
+              <FileName>pcf8574.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\PCF8574\pcf8574.c</FilePath>
+            </File>
+            <File>
+              <FileName>device_hw.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\MIDD\device_hw.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -3299,6 +3324,11 @@
               <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_0.cpp</FilePath>
             </File>
             <File>
+              <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_10.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_10.cpp</FilePath>
+            </File>
+            <File>
               <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_11.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_11.cpp</FilePath>
@@ -3307,6 +3337,16 @@
               <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_14.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_14.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_16.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_16.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_19.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_19.cpp</FilePath>
             </File>
             <File>
               <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_9.cpp</FileName>
@@ -3354,14 +3394,14 @@
               <FilePath>../touchgfx/generated/fonts/src/generatedfont.cpp</FilePath>
             </File>
             <File>
-              <FileName>image_alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.cpp</FileName>
+              <FileName>image_alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.cpp</FileName>
               <FileType>8</FileType>
-              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.cpp</FilePath>
+              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.cpp</FilePath>
             </File>
             <File>
-              <FileName>image_alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.cpp</FileName>
+              <FileName>image_alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.cpp</FileName>
               <FileType>8</FileType>
-              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.cpp</FilePath>
+              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.cpp</FilePath>
             </File>
             <File>
               <FileName>Kerning_NotoSansCJKsc_Medium_otf_10_4bpp.cpp</FileName>

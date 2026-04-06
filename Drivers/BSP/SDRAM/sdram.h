@@ -1,14 +1,13 @@
 #ifndef _SDRAM_H
 #define _SDRAM_H
+
 /* Includes ------------------------------------------------------------------*/
-#include "fmc.h"
 #include "main.h"
+#include "fmc.h"
 
 #ifdef __cplusplus
 extern "C" {
 #endif
-
-#include "main.h"
 
 /* 宏定义 */
 /******************************************************************************************/

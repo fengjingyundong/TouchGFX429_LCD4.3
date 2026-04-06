@@ -61,10 +61,20 @@ void Error_Handler(void);
 #define PIXELS_H 480
 #define PIXELS_W 800
 #define LTDC_BUFF_ADDR 0xC0000000
+#define T_RST_Pin GPIO_PIN_8
+#define T_RST_GPIO_Port GPIOI
 #define LED1_Pin GPIO_PIN_0
 #define LED1_GPIO_Port GPIOB
 #define LED0_Pin GPIO_PIN_1
 #define LED0_GPIO_Port GPIOB
+#define T_SCL_Pin GPIO_PIN_6
+#define T_SCL_GPIO_Port GPIOH
+#define T_INT_Pin GPIO_PIN_7
+#define T_INT_GPIO_Port GPIOH
+#define I2C_INT_Pin GPIO_PIN_12
+#define I2C_INT_GPIO_Port GPIOB
+#define T_SDA_Pin GPIO_PIN_3
+#define T_SDA_GPIO_Port GPIOI
 #define LCD_BL_Pin GPIO_PIN_5
 #define LCD_BL_GPIO_Port GPIOB
 

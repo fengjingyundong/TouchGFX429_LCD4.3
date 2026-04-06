@@ -14,6 +14,13 @@ public:
     }
 
     void tick();
+
+    void btn_ledClicked();
+    
+    void btn_beepTouch();
+    void btn_beepClicked();
+    
+    
 protected:
     ModelListener* modelListener;
 };

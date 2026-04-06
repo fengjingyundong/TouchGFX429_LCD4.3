@@ -6,8 +6,11 @@
   <Texts>
     <TextGroup Id="Group1" />
     <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_ZDBB" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">Beep 蜂鸣器</Translation>
+      </Text>
       <Text Id="__SingleUse_G31P" Alignment="Center" TypographyId="NotoSansCJK_SC_10">
-        <Translation Language="GB">TouchGFX429-V1.0&#10;Date: 2026-04-03</Translation>
+        <Translation Language="GB">TouchGFX429-V1.0&#10;Date: 2026-04-06</Translation>
       </Text>
       <Text Id="__SingleUse_RCPB" Alignment="Left" TypographyId="NotoSansCJK_SC_20">
         <Translation Language="GB">你好 世界!</Translation>

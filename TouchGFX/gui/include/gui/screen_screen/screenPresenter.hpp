@@ -8,8 +8,7 @@ using namespace touchgfx;
 
 class screenView;
 
-class screenPresenter : public touchgfx::Presenter, public ModelListener
-{
+class screenPresenter : public touchgfx::Presenter, public ModelListener {
 public:
     screenPresenter(screenView& v);
 
@@ -25,7 +24,12 @@ public:
      */
     virtual void deactivate();
 
-    virtual ~screenPresenter() {}
+    virtual ~screenPresenter() { }
+
+    void onLEDButtonClicked();
+
+    void btn_beepTouch();
+    void btn_beepClicked();
 
 private:
     screenPresenter();

@@ -102,8 +102,11 @@ KEEP extern const touchgfx::GlyphNode glyphs_NotoSansCJKsc_Medium_otf_20_4bpp[] 
     {  6771, 0x00B0,   7,   7,  16,   0,   8,   0,   0, 0x00 },
     {     0, 0x4E16,  20,  19,  18,   0,  20,   0,   0, 0x00 },
     {   190, 0x4F60,  20,  20,  18,   0,  20,   0,   0, 0x00 },
+    {     0, 0x5668,  20,  19,  17,   0,  20,   0,   0, 0x00 },
     {     0, 0x597D,  20,  20,  18,   0,  20,   0,   0, 0x00 },
-    {     0, 0x754C,  19,  19,  17,   1,  20,   0,   0, 0x00 }
+    {     0, 0x754C,  19,  19,  17,   1,  20,   0,   0, 0x00 },
+    {     0, 0x8702,  20,  20,  18,   0,  20,   0,   0, 0x00 },
+    {     0, 0x9E23,  18,  20,  18,   1,  20,   0,   0, 0x00 }
 };
 
 // NotoSansCJKsc_Medium_otf_20_4bpp
@@ -114,9 +117,15 @@ KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_0[] FONT_GLY
 FONT_GLYPH_LOCATION_FLASH_PRAGMA
 KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_9[] FONT_GLYPH_LOCATION_FLASH_ATTRIBUTE;
 FONT_GLYPH_LOCATION_FLASH_PRAGMA
+KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_10[] FONT_GLYPH_LOCATION_FLASH_ATTRIBUTE;
+FONT_GLYPH_LOCATION_FLASH_PRAGMA
 KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_11[] FONT_GLYPH_LOCATION_FLASH_ATTRIBUTE;
 FONT_GLYPH_LOCATION_FLASH_PRAGMA
 KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_14[] FONT_GLYPH_LOCATION_FLASH_ATTRIBUTE;
+FONT_GLYPH_LOCATION_FLASH_PRAGMA
+KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_16[] FONT_GLYPH_LOCATION_FLASH_ATTRIBUTE;
+FONT_GLYPH_LOCATION_FLASH_PRAGMA
+KEEP extern const uint8_t unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_19[] FONT_GLYPH_LOCATION_FLASH_ATTRIBUTE;
 FONT_SEARCHTABLE_LOCATION_FLASH_PRAGMA
 KEEP extern const uint8_t* const unicodes_NotoSansCJKsc_Medium_otf_20_4bpp[] FONT_SEARCHTABLE_LOCATION_FLASH_ATTRIBUTE = {
     unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_0,
@@ -129,11 +138,16 @@ KEEP extern const uint8_t* const unicodes_NotoSansCJKsc_Medium_otf_20_4bpp[] FON
     0,
     0,
     unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_9,
-    0,
+    unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_10,
     unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_11,
     0,
     0,
-    unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_14
+    unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_14,
+    0,
+    unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_16,
+    0,
+    0,
+    unicodes_NotoSansCJKsc_Medium_otf_20_4bpp_19
 };
 FONT_KERNING_LOCATION_FLASH_PRAGMA
 KEEP extern const touchgfx::KerningNode kerning_NotoSansCJKsc_Medium_otf_20_4bpp[] FONT_KERNING_LOCATION_FLASH_ATTRIBUTE;
@@ -141,6 +155,6 @@ touchgfx::GeneratedFont& getFont_NotoSansCJKsc_Medium_otf_20_4bpp();
 
 touchgfx::GeneratedFont& getFont_NotoSansCJKsc_Medium_otf_20_4bpp()
 {
-    static touchgfx::GeneratedFont NotoSansCJKsc_Medium_otf_20_4bpp(glyphs_NotoSansCJKsc_Medium_otf_20_4bpp, 100, 26, 20, 0, 0, 4, 1, 1, 1, unicodes_NotoSansCJKsc_Medium_otf_20_4bpp, kerning_NotoSansCJKsc_Medium_otf_20_4bpp, 63, 0, 0, 0);
+    static touchgfx::GeneratedFont NotoSansCJKsc_Medium_otf_20_4bpp(glyphs_NotoSansCJKsc_Medium_otf_20_4bpp, 103, 26, 20, 0, 0, 4, 1, 1, 1, unicodes_NotoSansCJKsc_Medium_otf_20_4bpp, kerning_NotoSansCJKsc_Medium_otf_20_4bpp, 63, 0, 0, 0);
     return NotoSansCJKsc_Medium_otf_20_4bpp;
 }

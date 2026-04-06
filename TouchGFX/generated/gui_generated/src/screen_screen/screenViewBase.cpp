@@ -6,17 +6,20 @@
 #include <images/BitmapDatabase.hpp>
 #include <texts/TextKeysAndLanguages.hpp>
 
-screenViewBase::screenViewBase()
+screenViewBase::screenViewBase() :
+    buttonCallback(this, &screenViewBase::buttonCallbackHandler),
+    flexButtonCallback(this, &screenViewBase::flexButtonCallbackHandler)
 {
     __background.setPosition(0, 0, 800, 480);
     __background.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     add(__background);
 
-    btn_LED.setXY(0, 0);
-    btn_LED.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_MEDIUM_ROUNDED_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_MEDIUM_ROUNDED_PRESSED_ID));
+    btn_LED.setXY(619, 425);
+    btn_LED.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_SMALL_ROUNDED_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_SMALL_ROUNDED_ACTIVE_ID));
     btn_LED.setLabelText(touchgfx::TypedText(T___SINGLEUSE_H12H));
     btn_LED.setLabelColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     btn_LED.setLabelColorPressed(touchgfx::Color::getColorFromRGB(255, 255, 255));
+    btn_LED.setAction(buttonCallback);
     add(btn_LED);
 
     textArea1.setPosition(321, 210, 400, 50);
@@ -39,7 +42,7 @@ screenViewBase::screenViewBase()
     textArea_DateTime.setTypedText(touchgfx::TypedText(T___SINGLEUSE_I8LH));
     add(textArea_DateTime);
 
-    textArea4.setPosition(400, 154, 100, 25);
+    textArea4.setPosition(363, 151, 100, 25);
     textArea4.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     textArea4.setLinespacing(0);
     textArea4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_RCPB));
@@ -51,6 +54,22 @@ screenViewBase::screenViewBase()
     textArea5.setWideTextAction(WIDE_TEXT_WORDWRAP);
     textArea5.setTypedText(touchgfx::TypedText(T___SINGLEUSE_G31P));
     add(textArea5);
+
+    btn_beep.setBitmaps(Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_SMALL_ROUNDED_NORMAL_ID), Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_SMALL_ROUNDED_ACTIVE_ID));
+    btn_beep.setBitmapXY(0, 0);
+    btn_beep.setText(TypedText(T___SINGLEUSE_ZDBB));
+    btn_beep.setTextPosition(0, 13, 175, 50);
+    btn_beep.setTextColors(touchgfx::Color::getColorFromRGB(255, 255, 255), touchgfx::Color::getColorFromRGB(231, 154, 9));
+    btn_beep.setAction(flexButtonCallback);
+    btn_beep.setPosition(225, 425, 175, 50);
+    add(btn_beep);
+
+    repeatButton.setXY(423, 425);
+    repeatButton.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_SMALL_ROUNDED_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_SMALL_ROUNDED_ACTIVE_ID));
+    repeatButton.setDelay(12);
+    repeatButton.setInterval(60);
+    repeatButton.setAction(buttonCallback);
+    add(repeatButton);
 }
 
 screenViewBase::~screenViewBase()
@@ -61,4 +80,33 @@ screenViewBase::~screenViewBase()
 void screenViewBase::setupScreen()
 {
 
+}
+
+void screenViewBase::buttonCallbackHandler(const touchgfx::AbstractButton& src)
+{
+    if (&src == &btn_LED)
+    {
+        //btn_ledClicked
+        //When btn_LED clicked call virtual function
+        //Call btn_ledClickCallBack
+        btn_ledClickCallBack();
+    }
+    if (&src == &repeatButton)
+    {
+        //btn_repeat
+        //When repeatButton clicked call virtual function
+        //Call btn_repeatClickCallBack
+        btn_repeatClickCallBack();
+    }
+}
+
+void screenViewBase::flexButtonCallbackHandler(const touchgfx::AbstractButtonContainer& src)
+{
+    if (&src == &btn_beep)
+    {
+        //btn_beepTouch
+        //When btn_beep clicked call virtual function
+        //Call btn_beepTouchCallback
+        btn_beepTouchCallback();
+    }
 }

@@ -63,3 +63,6 @@ touchgfx_429\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 touchgfx_429\main.o: ../Core/Inc/gpio.h
 touchgfx_429\main.o: ../Core/Inc/fmc.h
 touchgfx_429\main.o: ../TouchGFX/App/app_touchgfx.h
+touchgfx_429\main.o: ../Drivers/BSP/DWT/dwt.h
+touchgfx_429\main.o: ../Drivers/BSP/TOUCH/gt1151.h
+touchgfx_429\main.o: ../Drivers/BSP/PCF8574/pcf8574.h

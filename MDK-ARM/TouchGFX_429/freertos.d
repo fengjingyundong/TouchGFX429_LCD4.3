@@ -52,6 +52,7 @@ touchgfx_429\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_e
 touchgfx_429\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
 touchgfx_429\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
 touchgfx_429\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+touchgfx_429\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
 touchgfx_429\freertos.o: ../TouchGFX/App/app_touchgfx.h
 touchgfx_429\freertos.o: ../Core/Inc/gpio.h
 touchgfx_429\freertos.o: ../Drivers/BSP/RGBLCD/rgblcd.h
@@ -59,3 +60,4 @@ touchgfx_429\freertos.o: ../Drivers/BSP/SDRAM/sdram.h
 touchgfx_429\freertos.o: ../Core/Inc/fmc.h
 touchgfx_429\freertos.o: ../Core/Inc/usart.h
 touchgfx_429\freertos.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+touchgfx_429\freertos.o: ../Drivers/BSP/TOUCH/gt1151.h
