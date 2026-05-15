@@ -6,17 +6,41 @@
   <Texts>
     <TextGroup Id="Group1" />
     <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_L3IH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_GJ9A" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_N3B1" Alignment="Center" TypographyId="NotoSansCJK_SC_10">
+        <Translation Language="GB">TouchGFX429-V1.0&#10;Date: 2026-05-15</Translation>
+      </Text>
+      <Text Id="__SingleUse_0YHX" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">油压标定</Translation>
+      </Text>
+      <Text Id="__SingleUse_YW9P" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">返回</Translation>
+      </Text>
+      <Text Id="__SingleUse_OX59" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">返回</Translation>
+      </Text>
+      <Text Id="__SingleUse_4DU6" Alignment="Left" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">2026/04/03    09:10:20</Translation>
+      </Text>
+      <Text Id="__SingleUse_1VAQ" Alignment="Left" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_CWNW" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
+        <Translation Language="GB">系统设置</Translation>
+      </Text>
       <Text Id="__SingleUse_ZDBB" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
         <Translation Language="GB">Beep 蜂鸣器</Translation>
-      </Text>
-      <Text Id="__SingleUse_G31P" Alignment="Center" TypographyId="NotoSansCJK_SC_10">
-        <Translation Language="GB">TouchGFX429-V1.0&#10;Date: 2026-04-06</Translation>
       </Text>
       <Text Id="__SingleUse_RCPB" Alignment="Left" TypographyId="NotoSansCJK_SC_20">
         <Translation Language="GB">你好 世界!</Translation>
       </Text>
       <Text Id="__SingleUse_I8LH" Alignment="Left" TypographyId="NotoSansCJK_SC_20">
-        <Translation Language="GB">2026/04/03    09:10:20</Translation>
+        <Translation Language="GB">&lt;value&gt;</Translation>
       </Text>
       <Text Id="__SingleUse_BZH1" Alignment="Left" TypographyId="NotoSansCJK_SC_40">
         <Translation Language="GB">°C</Translation>
@@ -28,7 +52,7 @@
         <Translation Language="GB">The Temperture: &lt;value&gt;</Translation>
       </Text>
       <Text Id="__SingleUse_H12H" Alignment="Center" TypographyId="NotoSansCJK_SC_20">
-        <Translation Language="GB">Button-LED</Translation>
+        <Translation Language="GB">LED_1</Translation>
       </Text>
     </TextGroup>
   </Texts>

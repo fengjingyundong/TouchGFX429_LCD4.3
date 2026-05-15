@@ -2,13 +2,13 @@
   "Application": {
     "Screens": [
       {
-        "Name": "screen",
+        "Name": "Main",
         "Components": [
           {
             "Type": "ButtonWithLabel",
-            "Name": "btn_LED",
-            "X": 619,
-            "Y": 425,
+            "Name": "btn_led",
+            "X": 413,
+            "Y": 424,
             "Width": 175,
             "Height": 50,
             "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
@@ -24,11 +24,58 @@
               "Green": 255,
               "Blue": 255
             },
-            "TextRotation": "0"
+            "TextRotation": "0",
+            "Clickable": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn_sysInfo",
+            "X": 619,
+            "Y": 424,
+            "Width": 175,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
+            "TextId": "__SingleUse_CWNW",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Clickable": true
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn_pressStd",
+            "X": 10,
+            "Y": 424,
+            "Width": 175,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
+            "TextId": "__SingleUse_0YHX",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Clickable": true
           },
           {
             "Type": "TextArea",
-            "Name": "textArea1",
+            "Name": "textArea_temperture",
             "X": 321,
             "Y": 210,
             "Width": 400,
@@ -48,7 +95,7 @@
           },
           {
             "Type": "TextArea",
-            "Name": "textArea2",
+            "Name": "textArea_unit",
             "X": 721,
             "Y": 210,
             "Width": 53,
@@ -63,21 +110,7 @@
           },
           {
             "Type": "TextArea",
-            "Name": "textArea_DateTime",
-            "X": 590,
-            "Width": 210,
-            "Height": 25,
-            "TextId": "__SingleUse_I8LH",
-            "TextRotation": "0",
-            "Color": {
-              "Red": 255,
-              "Green": 255,
-              "Blue": 255
-            }
-          },
-          {
-            "Type": "TextArea",
-            "Name": "textArea4",
+            "Name": "textArea_HelloWorld",
             "X": 363,
             "Y": 151,
             "Width": 100,
@@ -91,25 +124,10 @@
             }
           },
           {
-            "Type": "TextArea",
-            "Name": "textArea5",
-            "Y": 455,
-            "Width": 100,
-            "Height": 25,
-            "TextId": "__SingleUse_G31P",
-            "TextRotation": "0",
-            "Color": {
-              "Red": 255,
-              "Green": 255,
-              "Blue": 255
-            },
-            "WideTextAction": 1
-          },
-          {
             "Type": "FlexButton",
             "Name": "btn_beep",
-            "X": 225,
-            "Y": 425,
+            "X": 208,
+            "Y": 424,
             "Width": 175,
             "Height": 50,
             "ButtonTrigger": {
@@ -142,16 +160,24 @@
             "Clickable": true
           },
           {
-            "Type": "RepeatButton",
-            "Name": "repeatButton",
-            "X": 423,
-            "Y": 425,
-            "Width": 175,
-            "Height": 50,
-            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
-            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
-            "Delay": 200,
-            "Interval": 1000
+            "Type": "TextArea",
+            "Name": "textArea_dateTime",
+            "X": 590,
+            "Width": 210,
+            "Height": 25,
+            "LockPosition": true,
+            "TextId": "__SingleUse_I8LH",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_GJ9A",
+              "UseBuffer": true,
+              "BufferSize": 30
+            }
           }
         ],
         "Interactions": [
@@ -159,22 +185,11 @@
             "InteractionName": "btn_ledClicked",
             "Trigger": {
               "Type": "TriggerClicked",
-              "TriggerComponent": "btn_LED"
+              "TriggerComponent": "btn_led"
             },
             "Action": {
               "Type": "ActionCustom",
               "FunctionName": "btn_ledClickCallBack"
-            }
-          },
-          {
-            "InteractionName": "btn_repeat",
-            "Trigger": {
-              "Type": "TriggerClicked",
-              "TriggerComponent": "repeatButton"
-            },
-            "Action": {
-              "Type": "ActionCustom",
-              "FunctionName": "btn_repeatClickCallBack"
             }
           },
           {
@@ -187,6 +202,185 @@
               "Type": "ActionCustom",
               "FunctionName": "btn_beepTouchCallback"
             }
+          },
+          {
+            "InteractionName": "GotoPreeStd",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_pressStd"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "PressStd"
+            }
+          },
+          {
+            "InteractionName": "GotoSysInfo",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_sysInfo"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "SysInfo"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "SysInfo",
+        "Components": [
+          {
+            "Type": "TextArea",
+            "Name": "textArea_Ver",
+            "Y": 455,
+            "Width": 100,
+            "Height": 25,
+            "TextId": "__SingleUse_N3B1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "WideTextAction": 1
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn_return",
+            "X": 618,
+            "Y": 424,
+            "Width": 175,
+            "Height": 50,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
+            "TextId": "__SingleUse_OX59",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Clickable": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea_dateTime",
+            "X": 590,
+            "Width": 210,
+            "Height": 25,
+            "LockPosition": true,
+            "TextId": "__SingleUse_1VAQ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_L3IH",
+              "UseBuffer": true,
+              "BufferSize": 30
+            }
+          },
+          {
+            "Type": "Slider",
+            "Name": "slider_lcd",
+            "X": 50,
+            "Y": 70,
+            "Width": 32,
+            "Height": 300,
+            "LockPosition": true,
+            "BackgroundUnselected": "__generated\\alternate_theme_images_widgets_slider_vertical_thick_track_medium.png",
+            "BackgroundSelected": "__generated\\alternate_theme_images_widgets_slider_vertical_thick_filler_medium.png",
+            "Indicator": "__generated\\alternate_theme_images_widgets_slider_horizontal_thick_rounded_dark.png",
+            "BackgroundX": 12,
+            "IndicatorMax": 266,
+            "ValueMax": 100
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GotoMain",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Main"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "PressStd",
+        "Components": [
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn_return",
+            "X": 618,
+            "Y": 424,
+            "Width": 175,
+            "Height": 50,
+            "LockPosition": true,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_active.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.png",
+            "TextId": "__SingleUse_YW9P",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Clickable": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea_dateTime",
+            "X": 590,
+            "Width": 210,
+            "Height": 25,
+            "LockPosition": true,
+            "TextId": "__SingleUse_4DU6",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "GotoMain",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Main"
+            }
           }
         ]
       }
@@ -198,7 +392,7 @@
       "Height": 480
     },
     "SelectedColorDepth": 16,
-    "StartupScreenName": "screen",
+    "StartupScreenName": "Main",
     "SelectedStartupLanguage": "GB",
     "TouchGfxPath": "../Middlewares/ST/touchgfx",
     "UIPath": ".",

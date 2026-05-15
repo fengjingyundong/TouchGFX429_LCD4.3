@@ -58,6 +58,7 @@ touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/tou
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Texts.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/widgets/Button.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/widgets/AbstractButton.hpp
+touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/mixins/ClickListener.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/widgets/TextAreaWithWildcard.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/widgets/TextArea.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/containers/buttons/Buttons.hpp
@@ -78,5 +79,3 @@ touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/tou
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/containers/buttons/TouchButtonTrigger.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/containers/buttons/TwoWildcardTextButtonStyle.hpp
 touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/containers/buttons/WildcardTextButtonStyle.hpp
-touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/mixins/ClickListener.hpp
-touchgfx_429\screenpresenter.o: ../middlewares/st/touchgfx/framework/include/touchgfx/widgets/RepeatButton.hpp

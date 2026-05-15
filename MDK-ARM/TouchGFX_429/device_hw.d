@@ -1,6 +1,18 @@
 touchgfx_429\device_hw.o: ..\Drivers\BSP\MIDD\device_hw.c
 touchgfx_429\device_hw.o: ..\Drivers\BSP\MIDD\device_if.h
-touchgfx_429\device_hw.o: ../Core/Inc/gpio.h
+touchgfx_429\device_hw.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+touchgfx_429\device_hw.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+touchgfx_429\device_hw.o: ../Core/Inc/FreeRTOSConfig.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
 touchgfx_429\device_hw.o: ../Core/Inc/main.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
 touchgfx_429\device_hw.o: ../Core/Inc/stm32f4xx_hal_conf.h
@@ -9,7 +21,6 @@ touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f429xx.h
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Include/core_cm4.h
-touchgfx_429\device_hw.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Include/cmsis_version.h
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
@@ -17,7 +28,6 @@ touchgfx_429\device_hw.o: ../Drivers/CMSIS/Include/mpu_armv7.h
 touchgfx_429\device_hw.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
-touchgfx_429\device_hw.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
@@ -43,7 +53,10 @@ touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 touchgfx_429\device_hw.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+touchgfx_429\device_hw.o: ../Core/Inc/rtc.h
+touchgfx_429\device_hw.o: ../Core/Inc/gpio.h
 touchgfx_429\device_hw.o: ../Core/Inc/usart.h
-touchgfx_429\device_hw.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+touchgfx_429\device_hw.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 touchgfx_429\device_hw.o: ../Drivers/BSP/PCF8574/pcf8574.h
 touchgfx_429\device_hw.o: ../Core/Inc/i2c.h
+touchgfx_429\device_hw.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

@@ -1,8 +1,8 @@
 touchgfx_429\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
-touchgfx_429\stream_buffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
-touchgfx_429\stream_buffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+touchgfx_429\stream_buffer.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\stream_buffer.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 touchgfx_429\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
-touchgfx_429\stream_buffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+touchgfx_429\stream_buffer.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 touchgfx_429\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
 touchgfx_429\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
 touchgfx_429\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h

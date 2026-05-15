@@ -1,11 +1,11 @@
 touchgfx_429\texts.o: ../touchgfx/generated/texts/src/texts.cpp
-touchgfx_429\texts.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+touchgfx_429\texts.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/TextProvider.hpp
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Font.hpp
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Unicode.hpp
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Types.hpp
-touchgfx_429\texts.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
-touchgfx_429\texts.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\texts.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+touchgfx_429\texts.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Config.hpp
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Texts.hpp
 touchgfx_429\texts.o: ../middlewares/st/touchgfx/framework/include/touchgfx/TypedText.hpp

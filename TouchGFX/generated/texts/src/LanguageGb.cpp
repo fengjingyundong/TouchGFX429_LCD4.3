@@ -10,12 +10,20 @@ KEEP extern const uint32_t indicesGb[] TEXT_LOCATION_FLASH_ATTRIBUTE;
 // Remap all strings
 TEXT_LOCATION_FLASH_PRAGMA
 KEEP extern const uint32_t indicesGb[] TEXT_LOCATION_FLASH_ATTRIBUTE = {
-    86,  // T___SINGLEUSE_ZDBB: "Beep ???"
-    0,   // T___SINGLEUSE_G31P: "TouchGFX429-V1.0\nDate: 2026-04-05"
-    95,  // T___SINGLEUSE_RCPB: "?? ??!"
-    52,  // T___SINGLEUSE_I8LH: "2026/04/03    09:10:20"
-    105, // T___SINGLEUSE_BZH1: "?C"
-    102, // T___SINGLEUSE_IPMK: "0\n"
+    33,  // T___SINGLEUSE_L3IH: ""
+    33,  // T___SINGLEUSE_GJ9A: ""
+    0,   // T___SINGLEUSE_N3B1: "TouchGFX429-V1.0\nDate: 2026-04-06"
+    97,  // T___SINGLEUSE_0YHX: "????"
+    113, // T___SINGLEUSE_YW9P: "??"
+    113, // T___SINGLEUSE_OX59: "??"
+    52,  // T___SINGLEUSE_4DU6: "2026/04/03    09:10:20"
+    50,  // T___SINGLEUSE_1VAQ: "<>"
+    102, // T___SINGLEUSE_CWNW: "????"
+    75,  // T___SINGLEUSE_ZDBB: "Beep ???"
+    84,  // T___SINGLEUSE_RCPB: "?? ??!"
+    50,  // T___SINGLEUSE_I8LH: "<>"
+    110, // T___SINGLEUSE_BZH1: "?C"
+    107, // T___SINGLEUSE_IPMK: "0\n"
     34,  // T___SINGLEUSE_OB7W: "The Temperture: <>"
-    75   // T___SINGLEUSE_H12H: "Button-LED"
+    91   // T___SINGLEUSE_H12H: "LED_1"
 };

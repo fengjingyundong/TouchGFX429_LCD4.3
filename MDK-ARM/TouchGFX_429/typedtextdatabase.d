@@ -2,10 +2,10 @@ touchgfx_429\typedtextdatabase.o: ../touchgfx/generated/texts/src/typedtextdatab
 touchgfx_429\typedtextdatabase.o: ../middlewares/st/touchgfx/framework/include/touchgfx/TypedText.hpp
 touchgfx_429\typedtextdatabase.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Font.hpp
 touchgfx_429\typedtextdatabase.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Unicode.hpp
-touchgfx_429\typedtextdatabase.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+touchgfx_429\typedtextdatabase.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
 touchgfx_429\typedtextdatabase.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Types.hpp
-touchgfx_429\typedtextdatabase.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
-touchgfx_429\typedtextdatabase.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\typedtextdatabase.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+touchgfx_429\typedtextdatabase.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 touchgfx_429\typedtextdatabase.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Config.hpp
 touchgfx_429\typedtextdatabase.o: ../middlewares/st/touchgfx/framework/include/touchgfx/Texts.hpp
 touchgfx_429\typedtextdatabase.o: ../touchgfx/generated/fonts/include/fonts/GeneratedFont.hpp

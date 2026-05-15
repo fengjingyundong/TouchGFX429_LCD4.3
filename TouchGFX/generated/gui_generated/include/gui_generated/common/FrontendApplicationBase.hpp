@@ -17,19 +17,39 @@ public:
 
     virtual void changeToStartScreen()
     {
-        gotoscreenScreenNoTransition();
+        gotoMainScreenNoTransition();
     }
 
-    // screen
-    void gotoscreenScreenNoTransition();
+    // Main
+    void gotoMainScreenNoTransition();
+
+    void gotoMainScreenWipeTransitionWest();
+
+    void gotoMainScreenWipeTransitionEast();
+
+    // SysInfo
+    void gotoSysInfoScreenWipeTransitionEast();
+
+    // PressStd
+    void gotoPressStdScreenWipeTransitionWest();
 
 protected:
     touchgfx::Callback<FrontendApplicationBase> transitionCallback;
     FrontendHeap& frontendHeap;
     Model& model;
 
-    // screen
-    void gotoscreenScreenNoTransitionImpl();
+    // Main
+    void gotoMainScreenNoTransitionImpl();
+
+    void gotoMainScreenWipeTransitionWestImpl();
+
+    void gotoMainScreenWipeTransitionEastImpl();
+
+    // SysInfo
+    void gotoSysInfoScreenWipeTransitionEastImpl();
+
+    // PressStd
+    void gotoPressStdScreenWipeTransitionWestImpl();
 };
 
 #endif // FRONTENDAPPLICATIONBASE_HPP

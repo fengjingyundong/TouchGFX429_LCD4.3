@@ -20,10 +20,16 @@
     <ClCompile Include="..\..\gui\src\common\FrontendApplication.cpp"/>
     <ClCompile Include="..\..\generated\gui_generated\src\common\FrontendApplicationBase.cpp"/>
     <ClCompile Include="..\..\gui\src\model\Model.cpp"/>
-    <ClCompile Include="..\..\gui\src\screen_screen\screenPresenter.cpp"/>
-    <ClCompile Include="..\..\gui\src\screen_screen\screenView.cpp"/>
-    <ClCompile Include="..\..\generated\gui_generated\src\screen_screen\screenViewBase.cpp"/>
     <ClCompile Include="..\..\generated\simulator\src\video\SoftwareMJPEGDecoder.cpp"/>
+    <ClCompile Include="..\..\gui\src\main_screen\MainPresenter.cpp"/>
+    <ClCompile Include="..\..\gui\src\main_screen\MainView.cpp"/>
+    <ClCompile Include="..\..\generated\gui_generated\src\main_screen\MainViewBase.cpp"/>
+    <ClCompile Include="..\..\gui\src\pressstd_screen\PressStdPresenter.cpp"/>
+    <ClCompile Include="..\..\gui\src\pressstd_screen\PressStdView.cpp"/>
+    <ClCompile Include="..\..\generated\gui_generated\src\pressstd_screen\PressStdViewBase.cpp"/>
+    <ClCompile Include="..\..\gui\src\sysinfo_screen\SysInfoPresenter.cpp"/>
+    <ClCompile Include="..\..\gui\src\sysinfo_screen\SysInfoView.cpp"/>
+    <ClCompile Include="..\..\generated\gui_generated\src\sysinfo_screen\SysInfoViewBase.cpp"/>
   </ItemGroup>
   <ItemGroup>
     <None Include="$(ApplicationRoot)\assets\texts\texts.xml"/>
@@ -172,11 +178,17 @@
     <ClInclude Include="..\..\generated\simulator\include\simulator\video\MJPEGDecoder.hpp"/>
     <ClInclude Include="..\..\gui\include\gui\model\Model.hpp"/>
     <ClInclude Include="..\..\gui\include\gui\model\ModelListener.hpp"/>
-    <ClInclude Include="..\..\gui\include\gui\screen_screen\screenPresenter.hpp"/>
-    <ClInclude Include="..\..\gui\include\gui\screen_screen\screenView.hpp"/>
-    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\screen_screen\screenViewBase.hpp"/>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\common\SimConstants.hpp"/>
     <ClInclude Include="..\..\generated\simulator\include\simulator\video\SoftwareMJPEGDecoder.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\main_screen\MainPresenter.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\main_screen\MainView.hpp"/>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\main_screen\MainViewBase.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\pressstd_screen\PressStdPresenter.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\pressstd_screen\PressStdView.hpp"/>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\pressstd_screen\PressStdViewBase.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\sysinfo_screen\SysInfoPresenter.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\sysinfo_screen\SysInfoView.hpp"/>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\sysinfo_screen\SysInfoViewBase.hpp"/>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="$(ApplicationRoot)\generated\simulator\touchgfx.rc"/>

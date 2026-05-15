@@ -142,29 +142,17 @@
     <Filter Include="Source Files\gui\model">
       <UniqueIdentifier>455FA964-99EB-24C1-8507-CBD0A4917920</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\gui\screen_screen">
-      <UniqueIdentifier>F5034556-0BA0-B27B-1370-31C795BD5940</UniqueIdentifier>
-    </Filter>
     <Filter Include="Header Files\generated\gui_generated">
       <UniqueIdentifier>700FE61A-5AAF-5B88-7644-31610133E8FC</UniqueIdentifier>
     </Filter>
     <Filter Include="Header Files\gui\common">
       <UniqueIdentifier>7F0A63AB-85CB-FCA0-31CB-323E8B976C65</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\gui\screen_screen">
-      <UniqueIdentifier>A632CAC9-4977-4DC4-239D-DA0B7EE40158</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source Files\generated\gui_generated">
       <UniqueIdentifier>C747DF39-4CA6-3D62-CB7B-11A40A165294</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files\gui\common">
       <UniqueIdentifier>B503D228-A962-6EAB-1228-889ADFF4D264</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source Files\generated\gui_generated\screen_screen">
-      <UniqueIdentifier>07174446-87F8-6E24-91A6-CA1A3BBF9641</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Header Files\generated\gui_generated\screen_screen">
-      <UniqueIdentifier>4E3ADBBE-323E-9E75-BAE9-4F04383371D0</UniqueIdentifier>
     </Filter>
     <Filter Include="Header Files\generated\simulator\include">
       <UniqueIdentifier>F79CF9D0-6BEF-EC06-E08C-3A0AB12A7AB7</UniqueIdentifier>
@@ -183,6 +171,42 @@
     </Filter>
     <Filter Include="Header Files\generated\simulator\include\simulator\video">
       <UniqueIdentifier>9FA34823-7773-D275-D2E7-F6B1395B41EE</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\gui\pressstd_screen">
+      <UniqueIdentifier>11E54986-2716-37E8-2775-83ED7D157983</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\gui\pressstd_screen">
+      <UniqueIdentifier>5A406157-AEE4-A61E-D3B6-666C2041DB6D</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\gui\sysinfo_screen">
+      <UniqueIdentifier>CA79B1C2-7489-2DF9-CDCD-679A774E7884</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\gui\sysinfo_screen">
+      <UniqueIdentifier>1E289A53-449A-B4C3-D482-4322DDB66E34</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\gui\main_screen">
+      <UniqueIdentifier>4E6F8BFF-6E88-49DD-9033-7199C0DE7293</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\gui\main_screen">
+      <UniqueIdentifier>23377200-A89D-EF09-DDD4-6CEDBF28DE26</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\generated\gui_generated\main_screen">
+      <UniqueIdentifier>2AE5C2F9-8290-9C74-A582-3A8FB0DF65A7</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\generated\gui_generated\pressstd_screen">
+      <UniqueIdentifier>0A121054-94D4-E7A7-0F8B-0C2EBF3EE3DF</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\generated\gui_generated\pressstd_screen">
+      <UniqueIdentifier>17844A75-6CAA-2D27-1235-FC7366403319</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\generated\gui_generated\sysinfo_screen">
+      <UniqueIdentifier>ED9926EF-17A9-DEFA-B59D-1B00CD0BD1D2</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\generated\gui_generated\sysinfo_screen">
+      <UniqueIdentifier>9153DD58-1885-4DC4-76AA-33FCFCADF064</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\generated\gui_generated\main_screen">
+      <UniqueIdentifier>BA93824F-4747-564A-1CDB-DF5CD15A8A4B</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -213,17 +237,35 @@
     <ClCompile Include="..\..\gui\src\model\Model.cpp">
       <Filter>Source Files\gui\model</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\gui\src\screen_screen\screenPresenter.cpp">
-      <Filter>Source Files\gui\screen_screen</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\gui\src\screen_screen\screenView.cpp">
-      <Filter>Source Files\gui\screen_screen</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\generated\gui_generated\src\screen_screen\screenViewBase.cpp">
-      <Filter>Source Files\generated\gui_generated\screen_screen</Filter>
-    </ClCompile>
     <ClCompile Include="..\..\generated\simulator\src\video\SoftwareMJPEGDecoder.cpp">
       <Filter>Source Files\generated\simulator\video</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\main_screen\MainPresenter.cpp">
+      <Filter>Source Files\gui\main_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\main_screen\MainView.cpp">
+      <Filter>Source Files\gui\main_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\generated\gui_generated\src\main_screen\MainViewBase.cpp">
+      <Filter>Source Files\generated\gui_generated\main_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\pressstd_screen\PressStdPresenter.cpp">
+      <Filter>Source Files\gui\pressstd_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\pressstd_screen\PressStdView.cpp">
+      <Filter>Source Files\gui\pressstd_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\generated\gui_generated\src\pressstd_screen\PressStdViewBase.cpp">
+      <Filter>Source Files\generated\gui_generated\pressstd_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\sysinfo_screen\SysInfoPresenter.cpp">
+      <Filter>Source Files\gui\sysinfo_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\sysinfo_screen\SysInfoView.cpp">
+      <Filter>Source Files\gui\sysinfo_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\generated\gui_generated\src\sysinfo_screen\SysInfoViewBase.cpp">
+      <Filter>Source Files\generated\gui_generated\sysinfo_screen</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -661,20 +703,38 @@
     <ClInclude Include="..\..\gui\include\gui\model\ModelListener.hpp">
       <Filter>Header Files\gui\model</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\gui\include\gui\screen_screen\screenPresenter.hpp">
-      <Filter>Header Files\gui\screen_screen</Filter>
-    </ClInclude>
-    <ClInclude Include="..\..\gui\include\gui\screen_screen\screenView.hpp">
-      <Filter>Header Files\gui\screen_screen</Filter>
-    </ClInclude>
-    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\screen_screen\screenViewBase.hpp">
-      <Filter>Header Files\generated\gui_generated\screen_screen</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\common\SimConstants.hpp">
       <Filter>Header Files\generated\gui_generated\common</Filter>
     </ClInclude>
     <ClInclude Include="..\..\generated\simulator\include\simulator\video\SoftwareMJPEGDecoder.hpp">
       <Filter>Header Files\generated\simulator\include\simulator\video</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\main_screen\MainPresenter.hpp">
+      <Filter>Header Files\gui\main_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\main_screen\MainView.hpp">
+      <Filter>Header Files\gui\main_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\main_screen\MainViewBase.hpp">
+      <Filter>Header Files\generated\gui_generated\main_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\pressstd_screen\PressStdPresenter.hpp">
+      <Filter>Header Files\gui\pressstd_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\pressstd_screen\PressStdView.hpp">
+      <Filter>Header Files\gui\pressstd_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\pressstd_screen\PressStdViewBase.hpp">
+      <Filter>Header Files\generated\gui_generated\pressstd_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\sysinfo_screen\SysInfoPresenter.hpp">
+      <Filter>Header Files\gui\sysinfo_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\sysinfo_screen\SysInfoView.hpp">
+      <Filter>Header Files\gui\sysinfo_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\sysinfo_screen\SysInfoViewBase.hpp">
+      <Filter>Header Files\generated\gui_generated\sysinfo_screen</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

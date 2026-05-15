@@ -2,11 +2,11 @@ touchgfx_429\stm32touchcontroller.o: ../TouchGFX/target/STM32TouchController.cpp
 touchgfx_429\stm32touchcontroller.o: ../TouchGFX/target/STM32TouchController.hpp
 touchgfx_429\stm32touchcontroller.o: ../middlewares/st/touchgfx/framework/include/platform/driver/touch/TouchController.hpp
 touchgfx_429\stm32touchcontroller.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Types.hpp
-touchgfx_429\stm32touchcontroller.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
-touchgfx_429\stm32touchcontroller.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\stm32touchcontroller.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+touchgfx_429\stm32touchcontroller.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 touchgfx_429\stm32touchcontroller.o: ../middlewares/st/touchgfx/framework/include/touchgfx/hal/Config.hpp
 touchgfx_429\stm32touchcontroller.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/Freertos.h
-touchgfx_429\stm32touchcontroller.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+touchgfx_429\stm32touchcontroller.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 touchgfx_429\stm32touchcontroller.o: ../Core/Inc/FreeRTOSConfig.h
 touchgfx_429\stm32touchcontroller.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
 touchgfx_429\stm32touchcontroller.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
@@ -59,5 +59,5 @@ touchgfx_429\stm32touchcontroller.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4
 touchgfx_429\stm32touchcontroller.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 touchgfx_429\stm32touchcontroller.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 touchgfx_429\stm32touchcontroller.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
-touchgfx_429\stm32touchcontroller.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+touchgfx_429\stm32touchcontroller.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 touchgfx_429\stm32touchcontroller.o: ../Drivers/BSP/TOUCH/gt1151.h

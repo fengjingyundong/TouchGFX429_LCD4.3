@@ -1,7 +1,7 @@
 touchgfx_429\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
 touchgfx_429\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
-touchgfx_429\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
-touchgfx_429\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+touchgfx_429\croutine.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+touchgfx_429\croutine.o: C:\Users\wangp\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 touchgfx_429\croutine.o: ../Core/Inc/FreeRTOSConfig.h
 touchgfx_429\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
 touchgfx_429\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h

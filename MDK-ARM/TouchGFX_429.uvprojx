@@ -1,10 +1,7 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_projx.xsd">
-
   <SchemaVersion>2.1</SchemaVersion>
-
   <Header>### uVision Project, (C) Keil Software</Header>
-
   <Targets>
     <Target>
       <TargetName>TouchGFX_429</TargetName>
@@ -16,7 +13,7 @@
         <TargetCommonOption>
           <Device>STM32F429IGTx</Device>
           <Vendor>STMicroelectronics</Vendor>
-          <PackID>Keil.STM32F4xx_DFP.2.17.1</PackID>
+          <PackID>Keil.STM32F4xx_DFP.3.1.1</PackID>
           <PackURL>https://www.keil.com/pack/</PackURL>
           <Cpu>IRAM(0x20000000-0x2002FFFF) IRAM2(0x10000000-0x1000FFFF) IROM(0x8000000-0x80FFFFF)  CLOCK(25000000) FPU2 CPUTYPE("Cortex-M4") TZ</Cpu>
           <FlashUtilSpec></FlashUtilSpec>
@@ -805,6 +802,62 @@
               <FileName>rtc.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/rtc.c</FilePath>
+            </File>
+            <File>
+              <FileName>tim.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/tim.c</FilePath>
+              <FileOption>
+                <CommonProperty>
+                  <UseCPPCompiler>2</UseCPPCompiler>
+                  <RVCTCodeConst>0</RVCTCodeConst>
+                  <RVCTZI>0</RVCTZI>
+                  <RVCTOtherData>0</RVCTOtherData>
+                  <ModuleSelection>0</ModuleSelection>
+                  <IncludeInBuild>1</IncludeInBuild>
+                  <AlwaysBuild>2</AlwaysBuild>
+                  <GenerateAssemblyFile>2</GenerateAssemblyFile>
+                  <AssembleAssemblyFile>2</AssembleAssemblyFile>
+                  <PublicsOnly>2</PublicsOnly>
+                  <StopOnExitCode>11</StopOnExitCode>
+                  <CustomArgument></CustomArgument>
+                  <IncludeLibraryModules></IncludeLibraryModules>
+                  <ComprImg>1</ComprImg>
+                </CommonProperty>
+                <FileArmAds>
+                  <Cads>
+                    <interw>2</interw>
+                    <Optim>0</Optim>
+                    <oTime>2</oTime>
+                    <SplitLS>2</SplitLS>
+                    <OneElfS>2</OneElfS>
+                    <Strict>2</Strict>
+                    <EnumInt>2</EnumInt>
+                    <PlainCh>2</PlainCh>
+                    <Ropi>2</Ropi>
+                    <Rwpi>2</Rwpi>
+                    <wLevel>0</wLevel>
+                    <uThumb>2</uThumb>
+                    <uSurpInc>2</uSurpInc>
+                    <uC99>2</uC99>
+                    <uGnu>2</uGnu>
+                    <useXO>2</useXO>
+                    <v6Lang>0</v6Lang>
+                    <v6LangP>0</v6LangP>
+                    <vShortEn>2</vShortEn>
+                    <vShortWch>2</vShortWch>
+                    <v6Lto>2</v6Lto>
+                    <v6WtE>2</v6WtE>
+                    <v6Rtti>2</v6Rtti>
+                    <VariousControls>
+                      <MiscControls></MiscControls>
+                      <Define></Define>
+                      <Undefine></Undefine>
+                      <IncludePath></IncludePath>
+                    </VariousControls>
+                  </Cads>
+                </FileArmAds>
+              </FileOption>
             </File>
             <File>
               <FileName>usart.c</FileName>
@@ -1917,6 +1970,46 @@
           </Files>
         </Group>
         <Group>
+          <GroupName>Drivers/BSP</GroupName>
+          <Files>
+            <File>
+              <FileName>sdrem.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\SDRAM\sdrem.c</FilePath>
+            </File>
+            <File>
+              <FileName>rgblcd.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\RGBLCD\rgblcd.c</FilePath>
+            </File>
+            <File>
+              <FileName>dwt.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\DWT\dwt.c</FilePath>
+            </File>
+            <File>
+              <FileName>i2c_soft.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\TOUCH\i2c_soft.c</FilePath>
+            </File>
+            <File>
+              <FileName>gt1151.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\TOUCH\gt1151.c</FilePath>
+            </File>
+            <File>
+              <FileName>pcf8574.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\PCF8574\pcf8574.c</FilePath>
+            </File>
+            <File>
+              <FileName>device_hw.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Drivers\BSP\MIDD\device_hw.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
           <GroupName>Middlewares/FreeRTOS</GroupName>
           <GroupOption>
             <CommonProperty>
@@ -2547,46 +2640,6 @@
                   </Cads>
                 </FileArmAds>
               </FileOption>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>BSP</GroupName>
-          <Files>
-            <File>
-              <FileName>sdrem.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\SDRAM\sdrem.c</FilePath>
-            </File>
-            <File>
-              <FileName>rgblcd.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\RGBLCD\rgblcd.c</FilePath>
-            </File>
-            <File>
-              <FileName>dwt.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\DWT\dwt.c</FilePath>
-            </File>
-            <File>
-              <FileName>i2c_soft.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\TOUCH\i2c_soft.c</FilePath>
-            </File>
-            <File>
-              <FileName>gt1151.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\TOUCH\gt1151.c</FilePath>
-            </File>
-            <File>
-              <FileName>pcf8574.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\PCF8574\pcf8574.c</FilePath>
-            </File>
-            <File>
-              <FileName>device_hw.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Drivers\BSP\MIDD\device_hw.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -3269,19 +3322,39 @@
               <FilePath>../touchgfx/gui/src/common/frontendapplication.cpp</FilePath>
             </File>
             <File>
+              <FileName>MainPresenter.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/gui/src/main_screen/mainpresenter.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>MainView.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/gui/src/main_screen/mainview.cpp</FilePath>
+            </File>
+            <File>
               <FileName>Model.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/gui/src/model/model.cpp</FilePath>
             </File>
             <File>
-              <FileName>screenPresenter.cpp</FileName>
+              <FileName>PressStdPresenter.cpp</FileName>
               <FileType>8</FileType>
-              <FilePath>../touchgfx/gui/src/screen_screen/screenpresenter.cpp</FilePath>
+              <FilePath>../touchgfx/gui/src/pressstd_screen/pressstdpresenter.cpp</FilePath>
             </File>
             <File>
-              <FileName>screenView.cpp</FileName>
+              <FileName>PressStdView.cpp</FileName>
               <FileType>8</FileType>
-              <FilePath>../touchgfx/gui/src/screen_screen/screenview.cpp</FilePath>
+              <FilePath>../touchgfx/gui/src/pressstd_screen/pressstdview.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>SysInfoPresenter.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/gui/src/sysinfo_screen/sysinfopresenter.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>SysInfoView.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/gui/src/sysinfo_screen/sysinfoview.cpp</FilePath>
             </File>
           </Files>
         </Group>
@@ -3334,14 +3407,29 @@
               <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_11.cpp</FilePath>
             </File>
             <File>
+              <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_13.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_13.cpp</FilePath>
+            </File>
+            <File>
               <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_14.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_14.cpp</FilePath>
             </File>
             <File>
+              <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_15.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_15.cpp</FilePath>
+            </File>
+            <File>
               <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_16.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_16.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_17.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/fonts/src/font_notosanscjksc_medium_otf_20_4bpp_17.cpp</FilePath>
             </File>
             <File>
               <FileName>Font_NotoSansCJKsc_Medium_otf_20_4bpp_19.cpp</FileName>
@@ -3404,6 +3492,21 @@
               <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_button_regular_height_50_small_rounded_normal.cpp</FilePath>
             </File>
             <File>
+              <FileName>image_alternate_theme_images_widgets_slider_horizontal_thick_rounded_dark.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_slider_horizontal_thick_rounded_dark.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>image_alternate_theme_images_widgets_slider_vertical_thick_filler_medium.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_slider_vertical_thick_filler_medium.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>image_alternate_theme_images_widgets_slider_vertical_thick_track_medium.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/images/src/__generated/image_alternate_theme_images_widgets_slider_vertical_thick_track_medium.cpp</FilePath>
+            </File>
+            <File>
               <FileName>Kerning_NotoSansCJKsc_Medium_otf_10_4bpp.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/generated/fonts/src/kerning_notosanscjksc_medium_otf_10_4bpp.cpp</FilePath>
@@ -3444,14 +3547,24 @@
               <FilePath>../touchgfx/generated/texts/src/languagegb.cpp</FilePath>
             </File>
             <File>
-              <FileName>screenViewBase.cpp</FileName>
+              <FileName>MainViewBase.cpp</FileName>
               <FileType>8</FileType>
-              <FilePath>../touchgfx/generated/gui_generated/src/screen_screen/screenviewbase.cpp</FilePath>
+              <FilePath>../touchgfx/generated/gui_generated/src/main_screen/mainviewbase.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>PressStdViewBase.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/gui_generated/src/pressstd_screen/pressstdviewbase.cpp</FilePath>
             </File>
             <File>
               <FileName>SVGDatabase.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>../touchgfx/generated/images/src/svgdatabase.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>SysInfoViewBase.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../touchgfx/generated/gui_generated/src/sysinfo_screen/sysinfoviewbase.cpp</FilePath>
             </File>
             <File>
               <FileName>Table_NotoSansCJKsc_Medium_otf_10_4bpp.cpp</FileName>
@@ -3526,20 +3639,18 @@
       </Groups>
     </Target>
   </Targets>
-
   <RTE>
-    <apis/>
+    <apis></apis>
     <components>
       <component Cclass="CMSIS" Cgroup="CORE" Cvendor="ARM" Cversion="4.3.0" condition="CMSIS Core">
-        <package name="CMSIS" schemaVersion="1.3" url="http://www.keil.com/pack/" vendor="ARM" version="4.5.0"/>
+        <package name="CMSIS" schemaVersion="1.3" url="http://www.keil.com/pack/" vendor="ARM" version="4.5.0"></package>
         <targetInfos>
-          <targetInfo name="TouchGFX_429"/>
+          <targetInfo name="TouchGFX_429"></targetInfo>
         </targetInfos>
       </component>
     </components>
-    <files/>
+    <files></files>
   </RTE>
-
   <LayerInfo>
     <Layers>
       <Layer>
@@ -3548,5 +3659,4 @@
       </Layer>
     </Layers>
   </LayerInfo>
-
 </Project>
